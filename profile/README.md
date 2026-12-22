@@ -16,8 +16,6 @@ Create, read, update and delete data directly in native IFC files.</p>
 - **Edit in place**, matched by GlobalId.
 - **Write** IFC4X3_ADD2, IFC4 or IFC2X3.
 
-> **Status: 1.0 beta.** Try it on your models and tell us what works and what doesn't.
-
 ## Repositories
 
 | Repository | What |
